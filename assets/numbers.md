@@ -1,6 +1,6 @@
 # The numbers behind the cards
 
-2,497 contributions in the last twelve months, 217 days with at least one, 34 days in a row at best.
+2,490 contributions in the last twelve months, 220 days with at least one, 34 days in a row at best.
 
 | Month | Contributions |
 |---|---:|
@@ -16,7 +16,7 @@
 | September 2026 | 207 |
 | October 2026 | 546 |
 | November 2026 | 438 |
-| December 2026 | 628 |
+| December 2026 | 621 |
 
 | Language | Share of my public repositories |
 |---|---:|
