@@ -79,21 +79,22 @@ def languages(repos):
 
 
 def calendar(user):
-    """Kontribusi harian setahun terakhir, dikelompokkan per minggu seperti di GitHub."""
-    query = ("query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{"
+    """Kontribusi harian setahun terakhir per minggu, dan jumlahnya menurut GitHub."""
+    query = ("query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{totalContributions "
              "weeks{contributionDays{date contributionCount}}}}}}")
     data = get(f"{API}/graphql", {"query": query, "variables": {"u": user}})
-    weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
-    return [[(date.fromisoformat(d["date"]), d["contributionCount"]) for d in w["contributionDays"]] for w in weeks]
+    found = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    return [[(date.fromisoformat(d["date"]), d["contributionCount"]) for d in w["contributionDays"]]
+            for w in found["weeks"]], found["totalContributions"]
 
 
-def summary(weeks):
+def summary(weeks, total):
     days = [d for w in weeks for d in w]
     best = run = 0
     for _, count in days:
         run = run + 1 if count else 0
         best = max(best, run)
-    return {"total": sum(c for _, c in days), "active": sum(1 for _, c in days if c), "streak": best}
+    return {"total": total, "active": sum(1 for _, c in days if c), "streak": best}
 
 
 # ---------------------------------------------------------------- alat gambar
@@ -383,7 +384,8 @@ def table(weeks, facts, ranked):
     for day, count in (d for w in weeks for d in w):
         months[day.year, day.month] = months.get((day.year, day.month), 0) + count
     rows = [f"# The numbers behind the cards\n\n{facts['total']:,} contributions in the last twelve months, "
-            f"{facts['active']} days with at least one, {facts['streak']} days in a row at best.\n",
+            f"{facts['active']} days with at least one, {facts['streak']} days in a row at best. The total is the "
+            "one GitHub shows on my profile. The table covers the days on its calendar, which can start a week later.\n",
             "| Month | Contributions |\n|---|---:|"]
     rows += [f"| {MONTHS[m - 1]} {y} | {c} |" for (y, m), c in months.items()]
     rows += ["\n| Language | Share of my public repositories |\n|---|---:|"]
@@ -396,9 +398,9 @@ def main():
         sys.exit("pemakaian: GITHUB_TOKEN=... cards.py <nama-pengguna>")
     user, cfg = sys.argv[1], tomllib.loads((ROOT / "profile.toml").read_text())
     # Semua data diambil dulu. Kalau GitHub sedang gagal, kartu yang lama tidak tersentuh.
-    repos, weeks = repositories(user), calendar(user)
+    repos, (weeks, total) = repositories(user), calendar(user)
     ranked, counted = languages(repos)
-    facts = summary(weeks)
+    facts = summary(weeks, total)
     (ROOT / "assets/cards").mkdir(exist_ok=True)
     cards = [hero(cfg["hero"]), year(cfg["year"], weeks, facts), top_languages(cfg["languages"], ranked, counted),
              latest(cfg["latest"], repos, user)]
