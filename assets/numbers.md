@@ -1,6 +1,6 @@
 # The numbers behind the cards
 
-2,490 contributions in the last twelve months, 220 days with at least one, 34 days in a row at best.
+2,500 contributions in the last twelve months, 220 days with at least one, 34 days in a row at best. The total is the one GitHub shows on my profile. The table covers the days on its calendar, which can start a week later.
 
 | Month | Contributions |
 |---|---:|
