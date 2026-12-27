@@ -1,0 +1,95 @@
+# Semua teks di profil ini. Ubah di sini lalu push, sisanya digambar ulang sendiri
+# oleh GitHub Actions: kartu di assets/cards dan README.md. Angka kontribusi,
+# bahasa, dan daftar push terakhir tidak ada di sini karena diambil dari GitHub
+# setiap hari.
+#
+# Teks yang panjang dipatahkan sendiri ke baris berikutnya. Proyek baru cukup
+# ditambahkan sebagai [[project]]; selama assets/art/<art>.webp belum ada,
+# kartunya memakai kertas polos. dark = true berarti gambarnya gelap, jadi
+# tulisannya terang.
+
+[hero]
+label = "khaichi11/README.md"
+title = "Hi, I'm Khai. I teach small devices to see."
+text = "I study Computer Engineering at Brawijaya University and work on computer vision, deep learning, and machine learning that run on phones and other small hardware."
+
+[year]
+title = "My year in code"
+
+[languages]
+title = "What I write most"
+
+[latest]
+title = "Latest pushes"
+
+[[project]]
+art = "desk"
+wide = true
+name = "Tsunagu-Pad"
+repo = "tsunagupad"
+made_with = "C, GStreamer, WebRTC"
+text = "One desk for all your screens. An iPad becomes a second monitor you can draw on, and an Android phone, an iPad, or a Jetson opens in a window on your PC."
+alt = "Tsunagu-Pad: one line of paint running across a tablet, a laptop, and a phone"
+
+[[project]]
+art = "bowl"
+name = "MEIRA"
+repo = "MEIRA"
+made_with = "Flutter, on-device AI"
+text = "Offline kitchen assistant for Android. It numbers the ingredients in your photo and suggests what to cook."
+alt = "MEIRA: a chili, an egg, a tomato, and a lime, each with a number"
+
+[[project]]
+art = "exam"
+name = "CERDAS"
+repo = "Mobile-Cheating-Detection-YOLO"
+made_with = "Flutter, YOLOv12n"
+text = "Follows which way a head turns during an exam, all on the phone, and leaves the verdict to the teacher."
+alt = "CERDAS: a camera next to an exam answer sheet"
+
+[[project]]
+art = "plants"
+name = "PANDAI"
+repo = "Mobile-APP-Plant-Detection-Mobilenet"
+made_with = "Flutter, MobileNet"
+text = "Primary school students point a phone at a plant and learn what it is. Made with Team Terang Bulan."
+alt = "PANDAI: a potted plant framed by a viewfinder"
+
+[[project]]
+art = "pond"
+dark = true
+name = "FishFeed"
+repo = "Aplikasi-Sistem-Tertanam-FishFeed"
+made_with = "ESP32, Flutter, Firebase"
+text = "A feeder that keeps the schedule and watches the water, with an app to feed the fish from anywhere."
+alt = "FishFeed: two koi circling around their food, seen from above"
+
+[about]
+left_title = "What I do"
+left = [
+  "Build and deploy computer vision pipelines",
+  "Make deep learning models fit limited hardware",
+  "Put AI models inside mobile and embedded apps",
+  "Look for practical uses of machine learning",
+]
+right_title = "What I work with"
+right = [
+  ["Code", "Python, C++, C, Dart"],
+  ["Models", "PyTorch, TensorFlow, OpenCV"],
+  ["Apps", "Flutter, Firebase, Supabase"],
+  ["Tools", "Android Studio, Docker, Arduino"],
+  ["3D", "Fusion 360, Blender"],
+]
+
+[[link]]
+art = "camera"
+name = "Portfolio"
+text = "Every project, with demos"
+url = "https://portfolio-khairuramdhani.web.app"
+
+[[link]]
+art = "cable"
+dark = true
+name = "LinkedIn"
+text = "Say hello"
+url = "https://www.linkedin.com/in/khairuramdhani"

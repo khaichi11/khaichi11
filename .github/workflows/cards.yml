@@ -1,0 +1,43 @@
+name: cards
+
+# Menggambar ulang kartu dan README setiap kali ada push ke profil ini, sekali
+# sehari, dan kapan pun dijalankan manual dari tab Actions. Semuanya dihasilkan
+# di sini, bukan dari layanan luar, jadi tidak pernah mati karena layanan orang
+# lain kena batas pemakaian.
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 21 * * *"     # 04.17 WIB
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cards
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Gambar kartunya
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/cards.py "${{ github.repository_owner }}"
+
+      - name: Simpan kalau berubah
+        run: |
+          git add README.md assets
+          if git diff --cached --quiet; then
+            echo "tidak ada perubahan"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(assets): refresh the cards"
+          git push

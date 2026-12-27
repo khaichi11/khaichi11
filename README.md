@@ -1,85 +1,46 @@
-# Hi, I'm Khai
+<!-- Ditulis oleh scripts/cards.py. Yang diubah profile.toml, bukan berkas ini. -->
+<p align="center"><picture><source media="(max-width: 1279px)" srcset="assets/cards/hero-narrow.svg" width="410"><img align="top" src="assets/cards/hero.svg" width="820" alt="khaichi, spelled with a pencil, a ribbon cable, a camera, a chili, a koi, a ruler, and a potted plant. Hi, I'm Khai. I teach small devices to see."></picture><!--
+--><picture><source media="(max-width: 1279px)" srcset="assets/cards/year-narrow.svg" width="410"><img align="top" src="assets/cards/year.svg" width="820" alt="My year in code: 2,497 contributions in the last 12 months, 317 in the loudest week, 20 to 26 December"></picture><!--
+--><img align="top" src="assets/cards/languages.svg" width="410" alt="What I write most: Dart 26%, Python 26%, Jupyter Notebook 19%, JavaScript 15%, C++ 5%"><!--
+--><a href="https://github.com/khaichi11?tab=repositories"><img align="top" src="assets/cards/latest.svg" width="410" alt="Latest pushes: tsunagupad, RGB-D-dataset-Labelling-APP, Fusion-360-MCP-Server-AntiGravity, ukur-tangga"></a><!--
+--><a href="https://github.com/khaichi11/tsunagupad"><picture><source media="(max-width: 1279px)" srcset="assets/cards/desk-narrow.svg" width="410"><img align="top" src="assets/cards/desk.svg" width="820" alt="Tsunagu-Pad: one line of paint running across a tablet, a laptop, and a phone"></picture></a><!--
+--><a href="https://github.com/khaichi11/MEIRA"><img align="top" src="assets/cards/bowl.svg" width="410" alt="MEIRA: a chili, an egg, a tomato, and a lime, each with a number"></a><!--
+--><a href="https://github.com/khaichi11/Mobile-Cheating-Detection-YOLO"><img align="top" src="assets/cards/exam.svg" width="410" alt="CERDAS: a camera next to an exam answer sheet"></a><!--
+--><a href="https://github.com/khaichi11/Mobile-APP-Plant-Detection-Mobilenet"><img align="top" src="assets/cards/plants.svg" width="410" alt="PANDAI: a potted plant framed by a viewfinder"></a><!--
+--><a href="https://github.com/khaichi11/Aplikasi-Sistem-Tertanam-FishFeed"><img align="top" src="assets/cards/pond.svg" width="410" alt="FishFeed: two koi circling around their food, seen from above"></a><!--
+--><picture><source media="(max-width: 1279px)" srcset="assets/cards/about-narrow.svg" width="410"><img align="top" src="assets/cards/about.svg" width="820" alt="What I do: Build and deploy computer vision pipelines; Make deep learning models fit limited hardware; Put AI models inside mobile and embedded apps; Look for practical uses of machine learning. What I work with: Code: Python, C++, C, Dart; Models: PyTorch, TensorFlow, OpenCV; Apps: Flutter, Firebase, Supabase; Tools: Android Studio, Docker, Arduino; 3D: Fusion 360, Blender"></picture><!--
+--><a href="https://portfolio-khairuramdhani.web.app"><img align="top" src="assets/cards/camera.svg" width="410" alt="Portfolio"></a><!--
+--><a href="https://www.linkedin.com/in/khairuramdhani"><img align="top" src="assets/cards/cable.svg" width="410" alt="LinkedIn"></a></p>
 
-- Computer Engineering student at Brawijaya University, Malang
-- Interested in **Computer Vision**, **Deep Learning**, and **Machine Learning**
-- Focused on **on-device AI deployment** for **mobile and resource-constrained systems**
+<details>
+<summary>This page in plain text</summary>
+<br>
 
----
+I study Computer Engineering at Brawijaya University and work on computer vision, deep learning, and machine learning that run on phones and other small hardware.
 
-## What I Do
-- Build and deploy **computer vision pipelines**
-- Optimize deep learning models for **limited hardware**
-- Integrate AI models into **mobile and embedded applications**
-- Explore practical applications of **ML & DL**
+- **[Tsunagu-Pad](https://github.com/khaichi11/tsunagupad)**: One desk for all your screens. An iPad becomes a second monitor you can draw on, and an Android phone, an iPad, or a Jetson opens in a window on your PC. C, GStreamer, WebRTC.
+- **[MEIRA](https://github.com/khaichi11/MEIRA)**: Offline kitchen assistant for Android. It numbers the ingredients in your photo and suggests what to cook. Flutter, on-device AI.
+- **[CERDAS](https://github.com/khaichi11/Mobile-Cheating-Detection-YOLO)**: Follows which way a head turns during an exam, all on the phone, and leaves the verdict to the teacher. Flutter, YOLOv12n.
+- **[PANDAI](https://github.com/khaichi11/Mobile-APP-Plant-Detection-Mobilenet)**: Primary school students point a phone at a plant and learn what it is. Made with Team Terang Bulan. Flutter, MobileNet.
+- **[FishFeed](https://github.com/khaichi11/Aplikasi-Sistem-Tertanam-FishFeed)**: A feeder that keeps the schedule and watches the water, with an app to feed the fish from anywhere. ESP32, Flutter, Firebase.
 
----
+**What I do**
 
-## Languages I actually write
+- Build and deploy computer vision pipelines
+- Make deep learning models fit limited hardware
+- Put AI models inside mobile and embedded apps
+- Look for practical uses of machine learning
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
-  <img alt="Most used languages across my public repositories" src="assets/languages-dark.svg" width="470">
-</picture>
+**What I work with**
 
-Counted per repository rather than per byte, so one notebook full of saved
-output does not drown out a project written in C. Forks and archived
-repositories are left out. The card is drawn by
-[scripts/langcard.py](scripts/langcard.py) and redrawn by a
-[workflow](.github/workflows/languages.yml) on every push and once a day, so it
-never waits on someone else's server.
+- Code: Python, C++, C, Dart
+- Models: PyTorch, TensorFlow, OpenCV
+- Apps: Flutter, Firebase, Supabase
+- Tools: Android Studio, Docker, Arduino
+- 3D: Fusion 360, Blender
 
----
+**Links**: [Portfolio](https://portfolio-khairuramdhani.web.app), [LinkedIn](https://www.linkedin.com/in/khairuramdhani)
 
-## Recently worked on
+The [numbers](assets/numbers.md) come from GitHub and are redrawn every day. Languages are counted per repository, without forks. Every object on this page was modelled in Blender: [source](blender).
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/recent-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/recent-light.svg">
-  <img alt="Repositories I pushed to most recently" src="assets/recent-dark.svg" width="470">
-</picture>
-
-- **[MEIRA](https://github.com/khaichi11/MEIRA)** — an offline kitchen and
-  nutrition assistant for Android. Photograph your ingredients and it marks and
-  names each one, reads package labels with OCR, suggests recipes from a book of
-  285 stored on the phone, and keeps your meal log, weight and fasting window.
-  Flutter in front, D-FINE, PP-OCRv5, Qwen3.5 and Whisper running on the device
-  itself, so nothing leaves the phone.
-- **[tsunagupad](https://github.com/khaichi11/tsunagupad)** — turns an iPad
-  into a second screen for Ubuntu over Wi-Fi: a monitor the compositor drives,
-  with Apple Pencil input and nothing to install on the iPad. Written in C with
-  GStreamer and WebRTC.
-
----
-
-## Tech Stack
-
-### Programming Languages
-<p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white"/>
-</p>
-
-### Frameworks & Tools
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Fusion%20360-FF6F00?style=flat&logo=autodesk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Blender-F5792A?style=flat&logo=blender&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white"/>
-</p>
-
----
-
-## Links
-- Portfolio: https://portfolio-khairuramdhani.web.app
-- GitHub: https://github.com/khaichi11
-- LinkedIn: https://www.linkedin.com/in/khairuramdhani
+</details>
