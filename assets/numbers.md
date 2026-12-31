@@ -1,6 +1,6 @@
 # The numbers behind the cards
 
-2,511 contributions in the last twelve months, 223 days with at least one, 34 days in a row at best. The total is the one GitHub shows on my profile. The table covers the days on its calendar, which can start a week later.
+2,516 contributions in the last twelve months, 224 days with at least one, 34 days in a row at best. The total is the one GitHub shows on my profile. The table covers the days on its calendar, which can start a week later.
 
 | Month | Contributions |
 |---|---:|
@@ -16,7 +16,7 @@
 | September 2026 | 207 |
 | October 2026 | 546 |
 | November 2026 | 438 |
-| December 2026 | 642 |
+| December 2026 | 647 |
 
 | Language | Share of my public repositories |
 |---|---:|
@@ -25,7 +25,7 @@
 | Jupyter Notebook | 18.6% |
 | JavaScript | 15.5% |
 | C++ | 5.0% |
-| C | 3.4% |
+| C | 3.3% |
 | CSS | 2.0% |
 | PowerShell | 1.6% |
 | HTML | 1.3% |
