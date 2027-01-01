@@ -17,6 +17,7 @@
 | October 2026 | 546 |
 | November 2026 | 438 |
 | December 2026 | 647 |
+| January 2027 | 0 |
 
 | Language | Share of my public repositories |
 |---|---:|
